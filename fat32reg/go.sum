@@ -1,7 +1,7 @@
 github.com/go-filesystems/detect v0.6.0 h1:ChWi8ZT4Tiaj53cUq07rO4+EYHGp/LxJCu2/yeUVRnY=
 github.com/go-filesystems/detect v0.6.0/go.mod h1:O4tcwj5LxtD9gvm+IznZCHwzFMdAXDML+8v2JnMv1DY=
-github.com/go-filesystems/fat32 v0.13.1 h1:OLAvEF2XCbVPnmQP4uIO1GioPX60hiIt58Iia+r6qD0=
-github.com/go-filesystems/fat32 v0.13.1/go.mod h1:D/wMdS8b7iQocG8yZgMFDagoCv/11RwYFd28XsMsdZ8=
+github.com/go-filesystems/fat32 v0.15.0 h1:tm7YwN0BjhI+jRFno02x8wXACxFTJTziaAQVEjT1ZD0=
+github.com/go-filesystems/fat32 v0.15.0/go.mod h1:D/wMdS8b7iQocG8yZgMFDagoCv/11RwYFd28XsMsdZ8=
 github.com/go-filesystems/interface v0.6.0 h1:+7nA5FHgs/B03rZ9p81bkm0+6ew9fEntTFK8L5Uu6pk=
 github.com/go-filesystems/interface v0.6.0/go.mod h1:u9v8mvapNV8djzObwCECdyd2g6JBU6HNTR4EAqxOn6U=
 github.com/go-volumes/gpt v0.3.0 h1:ZA33VVlmlkA47fFY+BkFylsufqq1TBoASIuBmri+xsw=
